@@ -142,6 +142,7 @@ Browser-based agents specialize in navigating and interacting with web interface
 | [Perplexity Comet](https://www.perplexity.ai/comet) | Perplexity AI | Upcoming | Commercial |
 | [Browser Use](https://browser-use.com/) | Y Combinator/ETH Zurich | Released | Commercial, Open-source |
 | [CloudCruise](https://www.cloudcruise.com/) | CloudCruise | Released | Commercial |
+| [TestMu Embody](https://www.testmuai.com/embody/) | TestMu AI | Released (2026) | Commercial (hosted machines GUI agents run on: macOS, Linux desktop, iOS Simulator, Android emulator, real phones) |
 | [Deep Research Agent](https://arxiv.org/abs/2307.13854) | OpenAI | Unreleased | Commercial, Research |
 | [Felluo AI](https://felluo.ai) | Felluo | Released | Commercial |
 | [Google Mariner](https://deepmind.google/discover/blog/introducing-mariner-ai/) | Google DeepMind | Unreleased | Commercial, Research |
