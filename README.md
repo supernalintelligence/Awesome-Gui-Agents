@@ -89,8 +89,11 @@ GUI compute agents are AI systems designed to interact with graphical user inter
 
 ## Open Source Agents
 
+
+
 | Name | Developer | License | Key Features | Environment |
 |------|-----------|---------|-------------|-------------|
+| [skycraft](https://github.com/craftlab-ai/skycraft) | CraftLab AI | MIT | Real-time desktop agent: screen watch + input + voice + MCP + safety gate + Rust GUI | Desktop (Win/Linux) |
 | [Agent S](https://github.com/simular-ai/Agent-S) | Simular AI | Research License | Web research, content summarization, data extraction | Browser, Desktop |
 | [Agent S2](https://github.com/simular-ai/Agent-S) | Simular AI | Research License | OSWorld: 34.5%; AndroidWorld: 50%; outperforms OpenAI CUA/Operator | Browser, Desktop, Phone |
 | [AutoGen](https://github.com/microsoft/autogen) | Microsoft | MIT | Agents can converse with each other to solve tasks | Browser |
