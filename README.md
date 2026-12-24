@@ -101,6 +101,7 @@ GUI compute agents are AI systems designed to interact with graphical user inter
 | [CogAgent](https://arxiv.org/abs/2307.13854) | Tsinghua Univ. & Zhipu | Research License (CC BY-NC) | High-performance open model rivaling closed models | Desktop, Browser |
 | [CrewAI](https://github.com/joaomdmoura/crewAI) | CrewAI | Proprietary | Enables orchestration of specialized agents in teams | Browser |
 | [HyperAgent](https://github.com/FSoft-AI4Code/HyperAgent) | FSoft-AI4Code | Apache 2.0 | Handles GitHub issue resolution, repository-level code generation | Browser, Desktop |
+| [Jester](https://github.com/Projectmonetspace/Jester) | Project Monet | Apache-2.0 | Any hosted or local model; click-only approvals for sending, deleting and buying | Desktop, Browser, Phone |
 | [LangGraph](https://github.com/langchain-ai/langgraph) | LangChain | MIT | Framework for building stateful, multi-agent systems | Browser |
 | [LLM Agents](https://github.com/NVlabs/llm-agents) | NVIDIA/Meta | Research License | Standardized evaluation for LLM agents | Browser |
 | [Octo](https://octo-models.github.io/) | Google DeepMind | Apache 2.0 | Zero-shot generalization to new objects and tasks | Physical World |
