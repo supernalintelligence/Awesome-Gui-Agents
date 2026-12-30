@@ -128,6 +128,7 @@ GUI compute agents are AI systems designed to interact with graphical user inter
 | [RT-2](https://robotics-transformer2.github.io/) | Google DeepMind | Vision-language-action model | 2023 |
 | [SayCan](https://arxiv.org/abs/2204.01691) | Google | Grounded language model for robotics | 2022 |
 | [SIMA](https://deepmind.google/discover/blog/sima-generalist-ai-agent-for-3d-virtual-environments/) | Google DeepMind | 3D virtual environments | 2024 |
+| [TickCUA](https://arxiv.org/abs/2612.44286) | — | Real-time visual memory and click targeting on changing job lists | 2026 |
 | [WebAgent](https://arxiv.org/abs/2307.13854) | Google DeepMind | Autonomous web browsing and form-filling | 2024 |
 
 ## By Environment
